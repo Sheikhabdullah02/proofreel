@@ -1,0 +1,201 @@
+{
+  "video_id": "aBcDeFgHiJk",
+  "title": null,
+  "author": null,
+  "source": "uploaded file (sample_transcript.srt)",
+  "method": "hierarchical",
+  "backend": "extractive",
+  "length": "medium",
+  "executive_summary": "The process has two stages, the light reactions and the Calvin cycle. The ATP and NADPH from the light reactions power every step of the Calvin cycle. To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.",
+  "detailed_summary": [
+    "The process has two stages, the light reactions and the Calvin cycle.",
+    "The light reactions happen in the thylakoid membranes inside the chloroplast.",
+    "In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.",
+    "The ATP and NADPH from the light reactions power every step of the Calvin cycle.",
+    "Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.",
+    "Farmers use this knowledge in greenhouses by controlling light, carbon dioxide and temperature.",
+    "To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.",
+    "The light reactions capture energy, and the Calvin cycle uses that energy to build sugar."
+  ],
+  "main_topics": [
+    "light reactions",
+    "Calvin cycle",
+    "carbon dioxide",
+    "light",
+    "energy",
+    "photosynthesis"
+  ],
+  "key_points": [
+    {
+      "text": "The process has two stages, the light reactions and the Calvin cycle.",
+      "timestamp": 300.0,
+      "time_label": "5:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=300s",
+      "evidence": "The process has two stages, the light reactions and the Calvin cycle.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 0
+    },
+    {
+      "text": "In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.",
+      "timestamp": 420.0,
+      "time_label": "7:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=420s",
+      "evidence": "In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 0
+    },
+    {
+      "text": "The ATP and NADPH from the light reactions power every step of the Calvin cycle.",
+      "timestamp": 1020.0,
+      "time_label": "17:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1020s",
+      "evidence": "The ATP and NADPH from the light reactions power every step of the Calvin cycle.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 0
+    },
+    {
+      "text": "Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.",
+      "timestamp": 1260.0,
+      "time_label": "21:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1260s",
+      "evidence": "Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 1
+    },
+    {
+      "text": "To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.",
+      "timestamp": 1700.0,
+      "time_label": "28:20",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1700s",
+      "evidence": "To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 1
+    },
+    {
+      "text": "The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.",
+      "timestamp": 1740.0,
+      "time_label": "29:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1740s",
+      "evidence": "The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.",
+      "support_score": 1.0,
+      "support_label": "strong",
+      "chunk_index": 1
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "title": "Light reactions / ATP",
+      "start": 5.0,
+      "end": 1030.0,
+      "time_label": "0:05",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=5s",
+      "summary": "The process has two stages, the light reactions and the Calvin cycle. The light reactions happen in the thylakoid membranes inside the chloroplast. In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons. The ATP and NADPH from the light reactions power every step of the Calvin cycle.",
+      "word_count": 245
+    },
+    {
+      "index": 1,
+      "title": "Glucose / Light intensity",
+      "start": 1080.0,
+      "end": 2005.0,
+      "time_label": "18:00",
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1080s",
+      "summary": "Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature. Farmers use this knowledge in greenhouses by controlling light, carbon dioxide and temperature. To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen. The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.",
+      "word_count": 156
+    }
+  ],
+  "terminology": [
+    {
+      "term": "light reactions",
+      "count": 6,
+      "first_timestamp": 300.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=300s"
+    },
+    {
+      "term": "Calvin cycle",
+      "count": 5,
+      "first_timestamp": 300.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=300s"
+    },
+    {
+      "term": "carbon dioxide",
+      "count": 5,
+      "first_timestamp": 840.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=840s"
+    },
+    {
+      "term": "ATP",
+      "count": 4,
+      "first_timestamp": 620.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=620s"
+    },
+    {
+      "term": "Earth",
+      "count": 2,
+      "first_timestamp": 70.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=70s"
+    },
+    {
+      "term": "NADPH",
+      "count": 2,
+      "first_timestamp": 620.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=620s"
+    },
+    {
+      "term": "Rubisco",
+      "count": 2,
+      "first_timestamp": 840.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=840s"
+    },
+    {
+      "term": "Celsius",
+      "count": 1,
+      "first_timestamp": 1420.0,
+      "link": "https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1420s"
+    }
+  ],
+  "conclusions": [
+    "The overall result is glucose, which the plant uses for growth and energy.",
+    "To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen."
+  ],
+  "statistics": {
+    "raw_segments": 35,
+    "clean_segments": 32,
+    "removed_segments": 3,
+    "sentences": 32,
+    "chunks": 2,
+    "raw_words": 415,
+    "clean_words": 401,
+    "timed_sentences": 32,
+    "transcript_start": "0:05",
+    "transcript_end": "33:25",
+    "known_duration": null,
+    "estimated_reading_minutes": 1.7
+  },
+  "evidence": {
+    "method": "Lexical evidence score: IDF-weighted term recall + word-pair recall against the best 1-2 sentence transcript passage, capped when numbers or negation differ.",
+    "disclaimer": "Scores measure textual overlap with the transcript, not the probability that a statement is true.",
+    "thresholds": {
+      "strong": 0.6,
+      "partial": 0.35
+    },
+    "key_points": {
+      "strong": 6,
+      "partial": 0,
+      "rejected_unsupported": 0
+    },
+    "executive_summary_support": [
+      "strong",
+      "strong",
+      "strong"
+    ],
+    "rejected_statements": []
+  },
+  "warnings": [],
+  "generated_at": "2026-12-10T08:44:56+00:00"
+}

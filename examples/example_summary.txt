@@ -1,0 +1,77 @@
+Video aBcDeFgHiJk
+======================================================================
+Video ID: aBcDeFgHiJk
+Method:   hierarchical (extractive, medium)
+Generated: 2026-12-10T08:44:56+00:00
+
+EXECUTIVE SUMMARY
+The process has two stages, the light reactions and the Calvin cycle. The ATP and NADPH from the light reactions power every step of the Calvin cycle. To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.
+
+DETAILED SUMMARY
+  - The process has two stages, the light reactions and the Calvin cycle.
+  - The light reactions happen in the thylakoid membranes inside the chloroplast.
+  - In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.
+  - The ATP and NADPH from the light reactions power every step of the Calvin cycle.
+  - Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.
+  - Farmers use this knowledge in greenhouses by controlling light, carbon dioxide and temperature.
+  - To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.
+  - The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.
+
+MAIN TOPICS
+  - light reactions
+  - Calvin cycle
+  - carbon dioxide
+  - light
+  - energy
+  - photosynthesis
+
+KEY POINTS
+  [   5:00] The process has two stages, the light reactions and the Calvin cycle.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=300s
+  [   7:00] In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=420s
+  [  17:00] The ATP and NADPH from the light reactions power every step of the Calvin cycle.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1020s
+  [  21:00] Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1260s
+  [  28:20] To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1700s
+  [  29:00] The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.
+            support: strong (1.00)  https://www.youtube.com/watch?v=aBcDeFgHiJk&t=1740s
+
+SECTIONS
+  [   0:05] Light reactions / ATP
+            The process has two stages, the light reactions and the Calvin cycle. The light reactions happen in the thylakoid membranes inside the chloroplast. In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons. The ATP and NADPH from the light reactions power every step of the Calvin cycle.
+  [  18:00] Glucose / Light intensity
+            Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature. Farmers use this knowledge in greenhouses by controlling light, carbon dioxide and temperature. To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen. The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.
+
+TERMINOLOGY
+  - light reactions (6x, first at 5:00)
+  - Calvin cycle (5x, first at 5:00)
+  - carbon dioxide (5x, first at 14:00)
+  - ATP (4x, first at 10:20)
+  - Earth (2x, first at 1:10)
+  - NADPH (2x, first at 10:20)
+  - Rubisco (2x, first at 14:00)
+  - Celsius (1x, first at 23:40)
+
+CONCLUSIONS
+  - The overall result is glucose, which the plant uses for growth and energy.
+  - To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.
+
+TRANSCRIPT STATISTICS
+  raw segments: 35
+  clean segments: 32
+  removed segments: 3
+  sentences: 32
+  chunks: 2
+  raw words: 415
+  clean words: 401
+  timed sentences: 32
+  transcript start: 0:05
+  transcript end: 33:25
+  known duration: None
+  estimated reading minutes: 1.7
+
+EVIDENCE
+  Scores measure textual overlap with the transcript, not the probability that a statement is true.

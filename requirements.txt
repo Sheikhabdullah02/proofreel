@@ -1,0 +1,6 @@
+# Web interface (app.py)
+streamlit>=1.46,<2
+# Downloads YouTube captions without an API key
+youtube-transcript-api>=1.2,<2
+# Test runner (pytest 9.2.0 crashes on Python 3.10, so stay on 8.x)
+pytest>=8.3,<9

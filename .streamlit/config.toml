@@ -1,0 +1,42 @@
+[server]
+# Transcripts are small text files; reject anything larger than 5 MB at the server.
+maxUploadSize = 5
+# No first-run "Email:" prompt, so run.bat / run.command start straight away.
+showEmailPrompt = false
+
+[client]
+# Hide developer-only items such as Deploy from the toolbar.
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+# Design: a cobalt "playhead" accent on cool paper (light) or deep ink (dark).
+# Fonts load from Google Fonts when online and fall back to the system sans-serif offline.
+# Streamlit follows the computer's light/dark setting; switch in the ⋮ menu > Settings.
+[theme]
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&display=swap"
+baseRadius = "0.6rem"
+buttonRadius = "full"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#2F5BEA"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#E8EDF5"
+textColor = "#172033"
+borderColor = "#D3DAE6"
+linkColor = "#2449C4"
+greenTextColor = "#17693A"
+orangeTextColor = "#8A4A00"
+
+[theme.dark]
+primaryColor = "#3D63E0"
+backgroundColor = "#0E1320"
+secondaryBackgroundColor = "#18203A"
+textColor = "#E4E9F5"
+borderColor = "#2A3452"
+linkColor = "#9DB5FF"
+greenTextColor = "#6FD99A"
+orangeTextColor = "#F5B967"

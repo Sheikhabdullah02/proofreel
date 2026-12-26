@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Music]
+
+2
+00:00:05,000 --> 00:00:12,000
+Hello everyone and welcome to this lecture on photosynthesis.
+
+3
+00:00:45,000 --> 00:00:52,000
+Um, today we will look at how plants turn light into chemical energy.
+
+4
+00:01:10,000 --> 00:01:18,000
+Almost all life on Earth depends on this process, either directly or through the food chain.
+
+5
+00:02:00,000 --> 00:02:08,000
+Photosynthesis takes place inside the chloroplasts of plant cells.
+
+6
+00:02:02,000 --> 00:02:08,000
+Photosynthesis takes place inside the chloroplasts of plant cells.
+
+7
+00:02:30,000 --> 00:02:40,000
+A single leaf cell can contain between 40 and 50 chloroplasts.
+
+8
+00:03:20,000 --> 00:03:28,000
+Chloroplasts contain chlorophyll, the green pigment that absorbs sunlight.
+
+9
+00:03:50,000 --> 00:03:58,000
+Chlorophyll absorbs mostly red and blue light and reflects green light, which is why leaves look green.
+
+10
+00:05:00,000 --> 00:05:08,000
+The process has two stages, the light reactions and the Calvin cycle.
+
+11
+00:05:40,000 --> 00:05:48,000
+The light reactions happen in the thylakoid membranes inside the chloroplast.
+
+12
+00:07:00,000 --> 00:07:10,000
+In the light reactions, chlorophyll absorbs light and splits water into oxygen, protons and electrons.
+
+13
+00:08:20,000 --> 00:08:28,000
+Uh, splitting water is called photolysis.
+
+14
+00:09:00,000 --> 00:09:08,000
+The oxygen is released as a waste product, which is the oxygen we breathe.
+
+15
+00:10:20,000 --> 00:10:30,000
+The light reactions also produce ATP and NADPH, which store energy for the next stage.
+
+16
+00:11:00,000 --> 00:11:08,000
+The electrons move along an electron transport chain, and this movement pumps protons across the membrane.
+
+17
+00:11:40,000 --> 00:11:48,000
+The enzyme ATP synthase uses that proton gradient to make ATP.
+
+18
+00:13:00,000 --> 00:13:08,000
+The Calvin cycle takes place in the stroma of the chloroplast.
+
+19
+00:14:00,000 --> 00:14:10,000
+In the Calvin cycle, carbon dioxide is fixed into sugar using the enzyme Rubisco.
+
+20
+00:14:40,000 --> 00:14:48,000
+Rubisco is probably the most abundant protein on Earth.
+
+21
+00:15:20,000 --> 00:15:28,000
+The cycle has three phases: carbon fixation, reduction and regeneration of the starting molecule.
+
+22
+00:17:00,000 --> 00:17:10,000
+The ATP and NADPH from the light reactions power every step of the Calvin cycle.
+
+23
+00:18:00,000 --> 00:18:08,000
+It takes six turns of the cycle to build one molecule of glucose.
+
+24
+00:19:00,000 --> 00:19:10,000
+Uh, the overall result is glucose, which the plant uses for growth and energy.
+
+25
+00:19:40,000 --> 00:19:48,000
+Plants also store glucose as starch and use it to build cellulose for their cell walls.
+
+26
+00:21:00,000 --> 00:21:12,000
+Several factors limit the rate of photosynthesis, including light intensity, carbon dioxide concentration and temperature.
+
+27
+00:21:50,000 --> 00:21:58,000
+At low light intensity, light is the limiting factor and the rate rises as light increases.
+
+28
+00:23:00,000 --> 00:23:08,000
+If the temperature is too high, enzymes such as Rubisco stop working properly.
+
+29
+00:23:40,000 --> 00:23:48,000
+Most plants photosynthesise fastest at around 25 degrees Celsius.
+
+30
+00:25:00,000 --> 00:25:10,000
+Farmers use this knowledge in greenhouses by controlling light, carbon dioxide and temperature.
+
+31
+00:25:40,000 --> 00:25:48,000
+Some greenhouses raise carbon dioxide levels to around 1000 parts per million to increase crop yields.
+
+32
+00:27:00,000 --> 00:27:05,000
+[Applause]
+
+33
+00:28:20,000 --> 00:28:30,000
+To summarise, photosynthesis converts light, water and carbon dioxide into glucose and oxygen.
+
+34
+00:29:00,000 --> 00:29:10,000
+The light reactions capture energy, and the Calvin cycle uses that energy to build sugar.
+
+35
+00:33:20,000 --> 00:33:25,000
+Thank you for listening.
