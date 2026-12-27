@@ -1,4 +1,4 @@
-# Proofreel
+# Proofreel: a YouTube video summariser that shows its proof
 
 Summarises a video and shows its proof. Give it a YouTube link or a transcript, and every key point comes with the moment it was said and the words that support it.
 
